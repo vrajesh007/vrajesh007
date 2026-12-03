@@ -86,7 +86,7 @@ I take products from an initial problem through architecture, implementation, re
 
 ### About the Public Repositories
 
-**[learn-vrajeshlabs](https://github.com/vrajesh007/learn-vrajeshlabs)** is my open-source undergraduate CS curriculum powering [learn.vrajeshlabs.com](https://learn.vrajeshlabs.com), including nine cold-open films, interactive labs across seven system boundaries, and the zero-dependency Node + SQLite `campushub-lab` audit starter. Other public repositories below contain earlier Android, QGIS/OpenLayers, Python, and data-analysis projects. Active store-published and commercial products remain in private repositories and are documented in full on [vrajeshlabs.com](https://vrajeshlabs.com).
+**[learn-vrajeshlabs](https://github.com/vrajesh007/learn-vrajeshlabs)** is my open-source undergraduate CS curriculum powering [learn.vrajeshlabs.com](https://learn.vrajeshlabs.com/), where students break and harden an AI-built app across login, security, speed & releases. Other public repositories below contain earlier Android, QGIS/OpenLayers, Python, and data-analysis projects. Active store-published and commercial products remain in private repositories and are documented in full on [vrajeshlabs.com](https://vrajeshlabs.com/).
 
 <br />
 

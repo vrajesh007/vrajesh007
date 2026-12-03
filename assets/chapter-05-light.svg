@@ -25,14 +25,14 @@
 
   <!-- Title + 1-line pitch -->
   <text x="26" y="72" font-family="Georgia, 'Times New Roman', Times, serif" font-size="22.5" font-weight="400" fill="#171512" letter-spacing="-0.4">Learn with Vrajesh Labs</text>
-  <text x="26" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4A453D">Interactive labs &amp; 9 cold-open films teaching security, auth, SQL &amp; ops.</text>
+  <text x="26" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4A453D">Break and harden an AI-built app across login, security, speed &amp; releases.</text>
 
   <!-- Vertical divider + 3-column invariant strip -->
   <line x1="494" y1="54" x2="494" y2="102" stroke="rgba(23, 21, 18, 0.11)" stroke-width="1"/>
-  <text x="510" y="72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#9F5A18">7 Boundaries</text>
-  <text x="510" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B6457">Real DevTools</text>
-  <text x="616" y="72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#9F5A18">9 Films</text>
-  <text x="616" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B6457">Cold opens</text>
-  <text x="722" y="72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#9F5A18">Node + SQLite</text>
-  <text x="722" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B6457">Audit starter</text>
+  <text x="510" y="72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#9F5A18">Browser Labs</text>
+  <text x="510" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B6457">Live DevTools</text>
+  <text x="616" y="72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#9F5A18">9 Explainers</text>
+  <text x="616" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B6457">2-min videos</text>
+  <text x="722" y="72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#9F5A18">Starter Repo</text>
+  <text x="722" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B6457">Clone &amp; fix</text>
 </svg>

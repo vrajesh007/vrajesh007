@@ -418,11 +418,11 @@ const CHAPTERS = [
     sourceLabel: 'PUBLIC SOURCE',
     title: 'Learn with Vrajesh Labs',
     category: 'INTERACTIVE CS STUDIO · SQLITE LAB',
-    pitch: 'Interactive labs & 9 cold-open films teaching security, auth, SQL & ops.',
+    pitch: 'Break and harden an AI-built app across login, security, speed & releases.',
     highlights: [
-      { value: '7 Boundaries', label: 'Real DevTools' },
-      { value: '9 Films', label: 'Cold opens' },
-      { value: 'Node + SQLite', label: 'Audit starter' },
+      { value: 'Browser Labs', label: 'Live DevTools' },
+      { value: '9 Explainers', label: '2-min videos' },
+      { value: 'Starter Repo', label: 'Clone & fix' },
     ],
   },
 ];
