@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vrajeshlabs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img src="./assets/btn-portfolio-dark.svg" height="36" alt="vrajeshlabs.com" /></picture></a>&nbsp;<a href="https://www.linkedin.com/in/vrajesh2597"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img src="./assets/btn-linkedin-dark.svg" height="36" alt="LinkedIn" /></picture></a>&nbsp;<a href="mailto:trivedi.vrajesh2597@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img src="./assets/btn-email-dark.svg" height="36" alt="Email" /></picture></a>&nbsp;<a href="https://www.youtube.com/@trivedi.vrajesh007"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-youtube-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-youtube-light.svg" /><img src="./assets/btn-youtube-dark.svg" height="36" alt="YouTube" /></picture></a>&nbsp;<a href="https://www.instagram.com/trivedi.vrajesh007/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-instagram-light.svg" /><img src="./assets/btn-instagram-dark.svg" height="36" alt="Instagram" /></picture></a>
+  <a href="https://vrajeshlabs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img src="./assets/btn-portfolio-dark.svg" height="36" alt="vrajeshlabs.com" /></picture></a>&nbsp;<a href="https://learn.vrajeshlabs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-learn-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-learn-light.svg" /><img src="./assets/btn-learn-dark.svg" height="36" alt="Learn with Vrajesh Labs" /></picture></a>&nbsp;<a href="https://www.linkedin.com/in/vrajesh2597"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img src="./assets/btn-linkedin-dark.svg" height="36" alt="LinkedIn" /></picture></a>&nbsp;<a href="mailto:trivedi.vrajesh2597@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img src="./assets/btn-email-dark.svg" height="36" alt="Email" /></picture></a>&nbsp;<a href="https://www.youtube.com/@trivedi.vrajesh007"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-youtube-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-youtube-light.svg" /><img src="./assets/btn-youtube-dark.svg" height="36" alt="YouTube" /></picture></a>&nbsp;<a href="https://www.instagram.com/trivedi.vrajesh007/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-instagram-light.svg" /><img src="./assets/btn-instagram-dark.svg" height="36" alt="Instagram" /></picture></a>
 </p>
 
 <br />
@@ -62,6 +62,18 @@ I take products from an initial problem through architecture, implementation, re
   <sub><code>JavaScript · MV3 · chrome.storage</code> &nbsp;·&nbsp; <a href="https://vrajeshlabs.com/projects/bulk-unsaver-for-insta/"><strong>Read Case Study →</strong></a> &nbsp;·&nbsp; <a href="https://chromewebstore.google.com/detail/bulk-unsaver-for-insta/jkkbfimmfiegakhkknnlolfgkhljggai"><strong>Chrome Web Store ↗</strong></a></sub>
 </p>
 
+<br />
+
+<p align="center">
+  <a href="https://learn.vrajeshlabs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chapter-05-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chapter-05-light.svg" /><img src="./assets/chapter-05-dark.svg" width="100%" alt="05 — Learn with Vrajesh Labs" /></picture></a>
+  <br />
+  <a href="https://learn.vrajeshlabs.com"><img src="./assets/preview-learn-vrajeshlabs.png" width="100%" alt="Learn with Vrajesh Labs — Interactive CS systems engineering studio and CampusHub lab" /></a>
+</p>
+
+<p align="center">
+  <sub><code>TypeScript · React · Cloudflare Pages Functions · Node SQLite</code> &nbsp;·&nbsp; <a href="https://learn.vrajeshlabs.com"><strong>Open Studio ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/vrajesh007/learn-vrajeshlabs"><strong>Public Repo ↗</strong></a></sub>
+</p>
+
 ---
 
 ### Capabilities & Process
@@ -74,7 +86,7 @@ I take products from an initial problem through architecture, implementation, re
 
 ### About the Public Repositories
 
-Public repositories below contain earlier Android, QGIS/OpenLayers, Python, and data-analysis projects. Active store-published and commercial products remain in private repositories and are documented in full on [vrajeshlabs.com](https://vrajeshlabs.com).
+**[learn-vrajeshlabs](https://github.com/vrajesh007/learn-vrajeshlabs)** is my open-source undergraduate CS curriculum powering [learn.vrajeshlabs.com](https://learn.vrajeshlabs.com), including nine cold-open films, interactive labs across seven system boundaries, and the zero-dependency Node + SQLite `campushub-lab` audit starter. Other public repositories below contain earlier Android, QGIS/OpenLayers, Python, and data-analysis projects. Active store-published and commercial products remain in private repositories and are documented in full on [vrajeshlabs.com](https://vrajeshlabs.com).
 
 <br />
 

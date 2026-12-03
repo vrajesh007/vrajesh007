@@ -125,6 +125,7 @@ const HERO_THEMES = {
     secondaryBtnText: '#E2E8F0',
     icons: {
       portfolio: '#FFFFFF',
+      learn: '#D4A359',
       linkedin: '#38BDF8',
       email: '#A5B4FC',
       youtube: '#F87171',
@@ -171,6 +172,7 @@ const HERO_THEMES = {
     secondaryBtnText: '#0F172A',
     icons: {
       portfolio: '#FFFFFF',
+      learn: '#9F5A18',
       linkedin: '#0284C7',
       email: '#4F46E5',
       youtube: '#DC2626',
@@ -181,6 +183,7 @@ const HERO_THEMES = {
 
 const PILL_ICONS = {
   portfolio: `<path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm6.93 6h-3.17a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8ZM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96ZM4.26 14a8.26 8.26 0 0 1 0-4h3.38a16.5 16.5 0 0 0-.14 2c0 .68.05 1.35.14 2Zm.82 2h3.17a15.65 15.65 0 0 0 1.38 3.56A8.03 8.03 0 0 1 5.08 16Zm3.17-8H5.08a8.03 8.03 0 0 1 4.55-3.56A15.65 15.65 0 0 0 8.25 8ZM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96ZM14.34 14H9.66a14.4 14.4 0 0 1-.16-2c0-.69.06-1.36.16-2h4.68c.1.64.16 1.31.16 2s-.06 1.36-.16 2Zm.29 5.56A15.65 15.65 0 0 0 16.01 16h3.17a8.03 8.03 0 0 1-4.55 3.56ZM16.36 14c.09-.65.14-1.32.14-2s-.05-1.35-.14-2h3.38a8.26 8.26 0 0 1 0 4Z"/>`,
+  learn: `<path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3Zm-7 9.18V16l7 3.82L19 16v-3.82L12 16l-7-3.82Z"/>`,
   linkedin: `<path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>`,
   email: `<path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/>`,
   youtube: `<path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.94C17.93 4.8 12 4.8 12 4.8s-5.93 0-7.64.45a2.75 2.75 0 0 0-1.94 1.94A28.7 28.7 0 0 0 2 12a28.7 28.7 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.94c1.71.45 7.64.45 7.64.45s5.93 0 7.64-.45a2.75 2.75 0 0 0 1.94-1.94A28.7 28.7 0 0 0 22 12a28.7 28.7 0 0 0-.42-4.81ZM10 15.08V8.92L15.27 12 10 15.08Z"/>`,
@@ -299,6 +302,13 @@ const BUTTONS = [
     aria: 'Visit vrajeshlabs.com portfolio',
   },
   {
+    id: 'learn',
+    label: 'Learn ↗',
+    width: 110,
+    primary: false,
+    aria: 'Open Learn with Vrajesh Labs interactive CS studio',
+  },
+  {
     id: 'linkedin',
     label: 'LinkedIn',
     width: 114,
@@ -401,6 +411,20 @@ const CHAPTERS = [
       { value: 'Locale-safe', label: 'DOM structure' },
     ],
   },
+  {
+    fileIndex: '05',
+    index: '05',
+    status: 'OPEN CURRICULUM · LIVE',
+    sourceLabel: 'PUBLIC SOURCE',
+    title: 'Learn with Vrajesh Labs',
+    category: 'INTERACTIVE CS STUDIO · SQLITE LAB',
+    pitch: 'Interactive labs & 9 cold-open films teaching security, auth, SQL & ops.',
+    highlights: [
+      { value: '7 Boundaries', label: 'Real DevTools' },
+      { value: '9 Films', label: 'Cold opens' },
+      { value: 'Node + SQLite', label: 'Audit starter' },
+    ],
+  },
 ];
 
 function renderChapter(ch, themeName) {
@@ -408,6 +432,7 @@ function renderChapter(ch, themeName) {
   const badgeWidth = Math.max(112, Math.round(ch.status.length * 6.4 + 20));
   const categoryX = 52 + badgeWidth + 14;
   const colPositions = [510, 616, 722];
+  const sourceLabel = ch.sourceLabel ?? 'PRIVATE SOURCE';
 
   const highlightNodes = ch.highlights
     .map((h, idx) => {
@@ -438,7 +463,7 @@ function renderChapter(ch, themeName) {
   <rect x="52" y="15" width="${badgeWidth}" height="20" rx="10" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="0.8"/>
   <text x="${52 + badgeWidth / 2}" y="28.5" text-anchor="middle" font-family="${FONTS.mono}" font-size="9.2" font-weight="600" fill="${t.pillText}" letter-spacing="0.5">${esc(ch.status)}</text>
   <text x="${categoryX}" y="28.5" font-family="${FONTS.mono}" font-size="10" fill="${t.muted}" letter-spacing="0.8">${esc(ch.category)}</text>
-  <text x="814" y="28.5" text-anchor="end" font-family="${FONTS.mono}" font-size="9.5" fill="${t.muted}" letter-spacing="0.7">PRIVATE SOURCE</text>
+  <text x="814" y="28.5" text-anchor="end" font-family="${FONTS.mono}" font-size="9.5" fill="${t.muted}" letter-spacing="0.7">${esc(sourceLabel)}</text>
 
   <line x1="26" y1="43" x2="814" y2="43" stroke="${t.divider}" stroke-width="1"/>
 
