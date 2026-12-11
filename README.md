@@ -9,31 +9,31 @@
 </p>
 
 <p align="center">
-  <a href="#show-audio-rewind" title="Audio Rewind"><picture><source
+  <a href="#user-content-show-audio-rewind" title="Audio Rewind"><picture><source
     media="(max-width: 365px)" srcset="./assets/jump-watch-small.svg" /><source
     media="(max-width: 417px)" srcset="./assets/jump-watch-mid.svg" /><source
     media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/jump-watch-small.svg" /><source
     media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/jump-watch-mid.svg" /><source
     media="(max-width: 1143px)" srcset="./assets/jump-watch-small.svg" /><source
-    media="(max-width: 1273px)" srcset="./assets/jump-watch-mid.svg" /><img src="./assets/jump-watch.svg" alt="Jump to Audio Rewind" /></picture></a><a href="#show-gphotos-unleashed" title="GPhotos Unleashed"><picture><source
+    media="(max-width: 1273px)" srcset="./assets/jump-watch-mid.svg" /><img src="./assets/jump-watch.svg" alt="Jump to Audio Rewind" /></picture></a><a href="#user-content-show-gphotos-unleashed" title="GPhotos Unleashed"><picture><source
     media="(max-width: 365px)" srcset="./assets/jump-photos-small.svg" /><source
     media="(max-width: 417px)" srcset="./assets/jump-photos-mid.svg" /><source
     media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/jump-photos-small.svg" /><source
     media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/jump-photos-mid.svg" /><source
     media="(max-width: 1143px)" srcset="./assets/jump-photos-small.svg" /><source
-    media="(max-width: 1273px)" srcset="./assets/jump-photos-mid.svg" /><img src="./assets/jump-photos.svg" alt="Jump to GPhotos Unleashed" /></picture></a><a href="#show-may-the-job-be-with-you" title="May The Job Be With You"><picture><source
+    media="(max-width: 1273px)" srcset="./assets/jump-photos-mid.svg" /><img src="./assets/jump-photos.svg" alt="Jump to GPhotos Unleashed" /></picture></a><a href="#user-content-show-may-the-job-be-with-you" title="May The Job Be With You"><picture><source
     media="(max-width: 365px)" srcset="./assets/jump-resume-small.svg" /><source
     media="(max-width: 417px)" srcset="./assets/jump-resume-mid.svg" /><source
     media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/jump-resume-small.svg" /><source
     media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/jump-resume-mid.svg" /><source
     media="(max-width: 1143px)" srcset="./assets/jump-resume-small.svg" /><source
-    media="(max-width: 1273px)" srcset="./assets/jump-resume-mid.svg" /><img src="./assets/jump-resume.svg" alt="Jump to May The Job Be With You" /></picture></a><a href="#show-bulk-unsaver-for-insta" title="Bulk Unsaver for Insta"><picture><source
+    media="(max-width: 1273px)" srcset="./assets/jump-resume-mid.svg" /><img src="./assets/jump-resume.svg" alt="Jump to May The Job Be With You" /></picture></a><a href="#user-content-show-bulk-unsaver-for-insta" title="Bulk Unsaver for Insta"><picture><source
     media="(max-width: 365px)" srcset="./assets/jump-bookmark-small.svg" /><source
     media="(max-width: 417px)" srcset="./assets/jump-bookmark-mid.svg" /><source
     media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/jump-bookmark-small.svg" /><source
     media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/jump-bookmark-mid.svg" /><source
     media="(max-width: 1143px)" srcset="./assets/jump-bookmark-small.svg" /><source
-    media="(max-width: 1273px)" srcset="./assets/jump-bookmark-mid.svg" /><img src="./assets/jump-bookmark.svg" alt="Jump to Bulk Unsaver for Insta" /></picture></a><a href="#show-learn-vrajeshlabs" title="Learn with Vrajesh Labs"><picture><source
+    media="(max-width: 1273px)" srcset="./assets/jump-bookmark-mid.svg" /><img src="./assets/jump-bookmark.svg" alt="Jump to Bulk Unsaver for Insta" /></picture></a><a href="#user-content-show-learn-vrajeshlabs" title="Learn with Vrajesh Labs"><picture><source
     media="(max-width: 365px)" srcset="./assets/jump-book-bar-small.svg" /><source
     media="(max-width: 417px)" srcset="./assets/jump-book-bar.svg" /><source
     media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/jump-book-small.svg" /><source
@@ -113,10 +113,10 @@ Two students see one seat left. Both get a confirmation. [How did that happen?](
 **[Open the labs](https://learn.vrajeshlabs.com/)** · [Source code](https://github.com/vrajesh007/learn-vrajeshlabs) · [Essays](https://learn.vrajeshlabs.com/articles/)
 
 <p align="center">
-  <a href="#after-hours"><picture><source media="(max-width: 900px)" srcset="./assets/sky-morning-small.svg" /><img src="./assets/sky-morning.svg" width="100%" alt="Under this sky, I dream. Then I build. Back to the top." /></picture></a>
+  <a href="#user-content-after-hours"><picture><source media="(max-width: 900px)" srcset="./assets/sky-morning-small.svg" /><img src="./assets/sky-morning.svg" width="100%" alt="Under this sky, I dream. Then I build. Back to the top." /></picture></a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vrajesh2597">LinkedIn</a> · <a href="https://www.youtube.com/@trivedi.vrajesh007">YouTube</a> · <a href="https://www.instagram.com/trivedi.vrajesh007/">Instagram</a><br />
-  <a href="https://vrajeshlabs.com/">Portfolio</a> · <a href="mailto:trivedi.vrajesh2597@gmail.com">Email</a> · <a href="#after-hours">Back to top ↑</a>
+  <a href="https://vrajeshlabs.com/">Portfolio</a> · <a href="mailto:trivedi.vrajesh2597@gmail.com">Email</a> · <a href="#user-content-after-hours">Back to top ↑</a>
 </p>
