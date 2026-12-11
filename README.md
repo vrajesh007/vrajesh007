@@ -117,6 +117,10 @@ Two students see one seat left. Both get a confirmation. [How did that happen?](
 `TypeScript` `React` `SQLite`<br />
 **[Open the labs](https://learn.vrajeshlabs.com/)** · [Source code](https://github.com/vrajesh007/learn-vrajeshlabs) · [Essays](https://learn.vrajeshlabs.com/articles/)
 
+### About the Public Repositories
+
+Other public repositories below contain earlier Android, QGIS/OpenLayers, Python, and data-analysis projects. Active store-published and commercial products remain in private repositories and are documented in full on [vrajeshlabs.com](https://vrajeshlabs.com/).
+
 <p align="center">
   <a href="#user-content-after-hours"><picture><source media="(max-width: 900px)" srcset="./assets/sky-morning-small.svg" /><img src="./assets/sky-morning.svg" width="100%" alt="Under this sky, I dream. Then I build. Back to the top." /></picture></a>
 </p>
