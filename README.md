@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  I build apps for Android and Wear OS, make Chrome extensions, and write illustrated CS lessons.<br />
+  <a name="show-audio-rewind">&#8203;</a>I build apps for Android and Wear OS, make Chrome extensions, and write illustrated CS lessons.<br />
   <strong>Open to work</strong> · <a href="mailto:trivedi.vrajesh2597@gmail.com">Email</a> · <a href="https://vrajeshlabs.com/">Site</a> · <a href="https://github.com/vrajesh007/learn-vrajeshlabs">Code</a>
 </p>
 
@@ -42,8 +42,6 @@
     media="(max-width: 1273px)" srcset="./assets/jump-book-mid.svg" /><img src="./assets/jump-book.svg" alt="Jump to Learn with Vrajesh Labs" /></picture></a>
 </p>
 
-<a name="show-audio-rewind"></a>
-<img src="./assets/spacer.svg" width="1" height="96" alt="" />
 <h3><picture><source media="(max-width: 900px)" srcset="./assets/sky-audio-small.svg" /><img src="./assets/sky-audio.svg" width="100%" alt="Audio Rewind" /></picture></h3>
 
 Missed a name? Replay the last 15 or 30 seconds of a session on your watch or phone, or read the transcript.
@@ -54,11 +52,9 @@ Missed a name? Replay the last 15 or 30 seconds of a session on your watch or ph
 
 I switch off Bluetooth mid-rewind to test the error message, then reconnect to check that both devices sync again.
 
-`Kotlin` `Android` `Wear OS`<br />
+<a name="show-gphotos-unleashed">&#8203;</a>`Kotlin` `Android` `Wear OS`<br />
 **[Case study](https://vrajeshlabs.com/projects/audio-rewind/)** · [Google Play](https://play.google.com/store/apps/details?id=com.audiorewind.watch)
 
-<a name="show-gphotos-unleashed"></a>
-<img src="./assets/spacer.svg" width="1" height="96" alt="" />
 <h3><picture><source media="(max-width: 900px)" srcset="./assets/sky-photos-small.svg" /><img src="./assets/sky-photos.svg" width="100%" alt="GPhotos Unleashed" /></picture></h3>
 
 Review the exact photos in a batch before you edit them. The extension checks each result in Google Photos.
@@ -69,11 +65,9 @@ Review the exact photos in a batch before you edit them. The extension checks ea
 
 When a reply goes missing, the extension marks the result as unknown. Only verified changes qualify for undo.
 
-`JavaScript` `MV3` `IndexedDB`<br />
+<a name="show-may-the-job-be-with-you">&#8203;</a>`JavaScript` `MV3` `IndexedDB`<br />
 **[Case study](https://vrajeshlabs.com/projects/gphotos-unleashed/)** · v1.1.0 review candidate
 
-<a name="show-may-the-job-be-with-you"></a>
-<img src="./assets/spacer.svg" width="1" height="96" alt="" />
 <h3><picture><source media="(max-width: 900px)" srcset="./assets/sky-jobs-small.svg" /><img src="./assets/sky-jobs.svg" width="100%" alt="May The Job Be With You" /></picture></h3>
 
 Fill job applications from a profile stored in Chrome. You review the answers and submit the form yourself.
@@ -84,11 +78,9 @@ Fill job applications from a profile stored in Chrome. You review the answers an
 
 If two fields could take the same answer, the side panel flags the match for review.
 
-`TypeScript` `MV3` `Dexie`<br />
+<a name="show-bulk-unsaver-for-insta">&#8203;</a>`TypeScript` `MV3` `Dexie`<br />
 **[Case study](https://vrajeshlabs.com/projects/may-the-job-be-with-you/)** · [Website](https://maythejobbewithyou.in/) · In development
 
-<a name="show-bulk-unsaver-for-insta"></a>
-<img src="./assets/spacer.svg" width="1" height="96" alt="" />
 <h3><picture><source media="(max-width: 900px)" srcset="./assets/sky-unsaver-small.svg" /><img src="./assets/sky-unsaver.svg" width="100%" alt="Bulk Unsaver for Insta" /></picture></h3>
 
 Clear Instagram saves in batches. Keep the Saved tab open and the extension continues while you work in another tab.
@@ -99,11 +91,9 @@ Clear Instagram saves in batches. Keep the Saved tab open and the extension cont
 
 Closing Chrome stops the run. A checkpoint after each removal lets the next run pick up where you left off.
 
-`JavaScript` `MV3` `chrome.storage`<br />
+<a name="show-learn-vrajeshlabs">&#8203;</a>`JavaScript` `MV3` `chrome.storage`<br />
 **[Case study](https://vrajeshlabs.com/projects/bulk-unsaver-for-insta/)** · [Chrome Web Store](https://chromewebstore.google.com/detail/bulk-unsaver-for-insta/jkkbfimmfiegakhkknnlolfgkhljggai)
 
-<a name="show-learn-vrajeshlabs"></a>
-<img src="./assets/spacer.svg" width="1" height="96" alt="" />
 <h3><picture><source media="(max-width: 900px)" srcset="./assets/sky-learn-small.svg" /><img src="./assets/sky-learn.svg" width="100%" alt="Learn with Vrajesh Labs" /></picture></h3>
 
 I built CampusHub to teach computer science. Trace a request from the browser to the database, then test a fix.
