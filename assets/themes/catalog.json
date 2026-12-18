@@ -1,0 +1,62 @@
+{
+  "sakura": {
+    "name": "Sakura",
+    "description": "a flowering cherry branch above a lakeside gate"
+  },
+  "drive": {
+    "name": "Neon Drive",
+    "description": "a retro sports car on a neon grid at sunset"
+  },
+  "ocean": {
+    "name": "Blue Depths",
+    "description": "a whale and a school of fish in sunlit water"
+  },
+  "deco": {
+    "name": "Art Deco",
+    "description": "a gold architectural skyline on deep green"
+  },
+  "citrus": {
+    "name": "Citrus",
+    "description": "a botanical study of oranges, leaves and blossoms"
+  },
+  "vinyl": {
+    "name": "Side A",
+    "description": "a record player with a lime sleeve"
+  },
+  "air": {
+    "name": "Cloud Nine",
+    "description": "striped hot-air balloons over layers of clouds"
+  },
+  "alpine": {
+    "name": "Silver Peaks",
+    "description": "a mountain cabin under the moon and stars"
+  },
+  "arcade": {
+    "name": "Sky Islands",
+    "description": "floating pixel islands with a waterfall"
+  },
+  "rangoli": {
+    "name": "Rangoli",
+    "description": "a rose, turquoise and saffron floral pattern"
+  },
+  "ghats": {
+    "name": "Western Ghats",
+    "description": "a train crossing a forest valley at sunset"
+  },
+  "orbit": {
+    "name": "Orbit",
+    "description": "a ringed planet against a starry sky"
+  },
+  "print": {
+    "name": "Bauhaus",
+    "description": "a red, yellow and blue geometric composition"
+  },
+  "blue": {
+    "name": "Blueprint",
+    "description": "an exploded view of a microchip"
+  },
+  "current": {
+    "name": "Bengaluru",
+    "description": "a desk overlooking Bengaluru at dusk"
+  }
+}
