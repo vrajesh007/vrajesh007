@@ -1,6 +1,6 @@
 <a name="after-hours"></a>
 <p align="center">
-  <a href="https://vrajeshlabs.com/"><img src="./assets/themes/air/hero.svg" width="100%" alt="Vrajesh Trivedi — striped hot-air balloons over layers of clouds" /></a>
+  <a href="https://vrajeshlabs.com/"><img src="./assets/themes/blue/hero.svg" width="100%" alt="Vrajesh Trivedi — an exploded view of a microchip" /></a>
 </p>
 
 <p align="center">
@@ -10,39 +10,39 @@
 
 <p align="center">
   <a href="#user-content-show-audio-rewind" title="Audio Rewind"><picture><source
-    media="(max-width: 365px)" srcset="./assets/themes/air/jump-watch-small.svg" /><source
-    media="(max-width: 417px)" srcset="./assets/themes/air/jump-watch-mid.svg" /><source
-    media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/themes/air/jump-watch-small.svg" /><source
-    media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/themes/air/jump-watch-mid.svg" /><source
-    media="(max-width: 1143px)" srcset="./assets/themes/air/jump-watch-small.svg" /><source
-    media="(max-width: 1273px)" srcset="./assets/themes/air/jump-watch-mid.svg" /><img src="./assets/themes/air/jump-watch.svg" alt="Jump to Audio Rewind" /></picture></a><a href="#user-content-show-gphotos-unleashed" title="GPhotos Unleashed"><picture><source
-    media="(max-width: 365px)" srcset="./assets/themes/air/jump-photos-small.svg" /><source
-    media="(max-width: 417px)" srcset="./assets/themes/air/jump-photos-mid.svg" /><source
-    media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/themes/air/jump-photos-small.svg" /><source
-    media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/themes/air/jump-photos-mid.svg" /><source
-    media="(max-width: 1143px)" srcset="./assets/themes/air/jump-photos-small.svg" /><source
-    media="(max-width: 1273px)" srcset="./assets/themes/air/jump-photos-mid.svg" /><img src="./assets/themes/air/jump-photos.svg" alt="Jump to GPhotos Unleashed" /></picture></a><a href="#user-content-show-may-the-job-be-with-you" title="May The Job Be With You"><picture><source
-    media="(max-width: 365px)" srcset="./assets/themes/air/jump-resume-small.svg" /><source
-    media="(max-width: 417px)" srcset="./assets/themes/air/jump-resume-mid.svg" /><source
-    media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/themes/air/jump-resume-small.svg" /><source
-    media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/themes/air/jump-resume-mid.svg" /><source
-    media="(max-width: 1143px)" srcset="./assets/themes/air/jump-resume-small.svg" /><source
-    media="(max-width: 1273px)" srcset="./assets/themes/air/jump-resume-mid.svg" /><img src="./assets/themes/air/jump-resume.svg" alt="Jump to May The Job Be With You" /></picture></a><a href="#user-content-show-bulk-unsaver-for-insta" title="Bulk Unsaver for Insta"><picture><source
-    media="(max-width: 365px)" srcset="./assets/themes/air/jump-bookmark-small.svg" /><source
-    media="(max-width: 417px)" srcset="./assets/themes/air/jump-bookmark-mid.svg" /><source
-    media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/themes/air/jump-bookmark-small.svg" /><source
-    media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/themes/air/jump-bookmark-mid.svg" /><source
-    media="(max-width: 1143px)" srcset="./assets/themes/air/jump-bookmark-small.svg" /><source
-    media="(max-width: 1273px)" srcset="./assets/themes/air/jump-bookmark-mid.svg" /><img src="./assets/themes/air/jump-bookmark.svg" alt="Jump to Bulk Unsaver for Insta" /></picture></a><a href="#user-content-show-learn-vrajeshlabs" title="Learn with Vrajesh Labs"><picture><source
-    media="(max-width: 365px)" srcset="./assets/themes/air/jump-book-bar-small.svg" /><source
-    media="(max-width: 417px)" srcset="./assets/themes/air/jump-book-bar.svg" /><source
-    media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/themes/air/jump-book-small.svg" /><source
-    media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/themes/air/jump-book-mid.svg" /><source
-    media="(max-width: 1143px)" srcset="./assets/themes/air/jump-book-small.svg" /><source
-    media="(max-width: 1273px)" srcset="./assets/themes/air/jump-book-mid.svg" /><img src="./assets/themes/air/jump-book.svg" alt="Jump to Learn with Vrajesh Labs" /></picture></a>
+    media="(max-width: 365px)" srcset="./assets/themes/blue/jump-watch-small.svg" /><source
+    media="(max-width: 417px)" srcset="./assets/themes/blue/jump-watch-mid.svg" /><source
+    media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/themes/blue/jump-watch-small.svg" /><source
+    media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/themes/blue/jump-watch-mid.svg" /><source
+    media="(max-width: 1143px)" srcset="./assets/themes/blue/jump-watch-small.svg" /><source
+    media="(max-width: 1273px)" srcset="./assets/themes/blue/jump-watch-mid.svg" /><img src="./assets/themes/blue/jump-watch.svg" alt="Jump to Audio Rewind" /></picture></a><a href="#user-content-show-gphotos-unleashed" title="GPhotos Unleashed"><picture><source
+    media="(max-width: 365px)" srcset="./assets/themes/blue/jump-photos-small.svg" /><source
+    media="(max-width: 417px)" srcset="./assets/themes/blue/jump-photos-mid.svg" /><source
+    media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/themes/blue/jump-photos-small.svg" /><source
+    media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/themes/blue/jump-photos-mid.svg" /><source
+    media="(max-width: 1143px)" srcset="./assets/themes/blue/jump-photos-small.svg" /><source
+    media="(max-width: 1273px)" srcset="./assets/themes/blue/jump-photos-mid.svg" /><img src="./assets/themes/blue/jump-photos.svg" alt="Jump to GPhotos Unleashed" /></picture></a><a href="#user-content-show-may-the-job-be-with-you" title="May The Job Be With You"><picture><source
+    media="(max-width: 365px)" srcset="./assets/themes/blue/jump-resume-small.svg" /><source
+    media="(max-width: 417px)" srcset="./assets/themes/blue/jump-resume-mid.svg" /><source
+    media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/themes/blue/jump-resume-small.svg" /><source
+    media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/themes/blue/jump-resume-mid.svg" /><source
+    media="(max-width: 1143px)" srcset="./assets/themes/blue/jump-resume-small.svg" /><source
+    media="(max-width: 1273px)" srcset="./assets/themes/blue/jump-resume-mid.svg" /><img src="./assets/themes/blue/jump-resume.svg" alt="Jump to May The Job Be With You" /></picture></a><a href="#user-content-show-bulk-unsaver-for-insta" title="Bulk Unsaver for Insta"><picture><source
+    media="(max-width: 365px)" srcset="./assets/themes/blue/jump-bookmark-small.svg" /><source
+    media="(max-width: 417px)" srcset="./assets/themes/blue/jump-bookmark-mid.svg" /><source
+    media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/themes/blue/jump-bookmark-small.svg" /><source
+    media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/themes/blue/jump-bookmark-mid.svg" /><source
+    media="(max-width: 1143px)" srcset="./assets/themes/blue/jump-bookmark-small.svg" /><source
+    media="(max-width: 1273px)" srcset="./assets/themes/blue/jump-bookmark-mid.svg" /><img src="./assets/themes/blue/jump-bookmark.svg" alt="Jump to Bulk Unsaver for Insta" /></picture></a><a href="#user-content-show-learn-vrajeshlabs" title="Learn with Vrajesh Labs"><picture><source
+    media="(max-width: 365px)" srcset="./assets/themes/blue/jump-book-bar-small.svg" /><source
+    media="(max-width: 417px)" srcset="./assets/themes/blue/jump-book-bar.svg" /><source
+    media="(max-width: 507px), (min-width: 768px) and (max-width: 795px)" srcset="./assets/themes/blue/jump-book-small.svg" /><source
+    media="(max-width: 641px), (min-width: 768px) and (max-width: 929px)" srcset="./assets/themes/blue/jump-book-mid.svg" /><source
+    media="(max-width: 1143px)" srcset="./assets/themes/blue/jump-book-small.svg" /><source
+    media="(max-width: 1273px)" srcset="./assets/themes/blue/jump-book-mid.svg" /><img src="./assets/themes/blue/jump-book.svg" alt="Jump to Learn with Vrajesh Labs" /></picture></a>
 </p>
 
-<h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/air/sky-audio-small.svg" /><img src="./assets/themes/air/sky-audio.svg" width="100%" alt="Audio Rewind" /></picture></h3>
+<h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/blue/sky-audio-small.svg" /><img src="./assets/themes/blue/sky-audio.svg" width="100%" alt="Audio Rewind" /></picture></h3>
 
 Missed a name? Replay the last 15 or 30 seconds of a session on your watch or phone, or read the transcript.
 
@@ -55,7 +55,7 @@ I switch off Bluetooth mid-rewind to test the error message, then reconnect to c
 <a name="show-gphotos-unleashed">&#8203;</a>`Kotlin` `Android` `Wear OS`<br />
 **[Case study](https://vrajeshlabs.com/projects/audio-rewind/)** · [Google Play](https://play.google.com/store/apps/details?id=com.audiorewind.watch)
 
-<h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/air/sky-photos-small.svg" /><img src="./assets/themes/air/sky-photos.svg" width="100%" alt="GPhotos Unleashed" /></picture></h3>
+<h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/blue/sky-photos-small.svg" /><img src="./assets/themes/blue/sky-photos.svg" width="100%" alt="GPhotos Unleashed" /></picture></h3>
 
 Review the exact photos in a batch before you edit them. The extension checks each result in Google Photos.
 
@@ -68,7 +68,7 @@ When a reply goes missing, the extension marks the result as unknown. Only verif
 <a name="show-may-the-job-be-with-you">&#8203;</a>`JavaScript` `MV3` `IndexedDB`<br />
 **[Case study](https://vrajeshlabs.com/projects/gphotos-unleashed/)** · v1.1.0 review candidate
 
-<h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/air/sky-jobs-small.svg" /><img src="./assets/themes/air/sky-jobs.svg" width="100%" alt="May The Job Be With You" /></picture></h3>
+<h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/blue/sky-jobs-small.svg" /><img src="./assets/themes/blue/sky-jobs.svg" width="100%" alt="May The Job Be With You" /></picture></h3>
 
 Fill job applications from a profile stored in Chrome. You review the answers and submit the form yourself.
 
@@ -81,7 +81,7 @@ If two fields could take the same answer, the side panel flags the match for rev
 <a name="show-bulk-unsaver-for-insta">&#8203;</a>`TypeScript` `MV3` `Dexie`<br />
 **[Case study](https://vrajeshlabs.com/projects/may-the-job-be-with-you/)** · [Website](https://maythejobbewithyou.in/) · In development
 
-<h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/air/sky-unsaver-small.svg" /><img src="./assets/themes/air/sky-unsaver.svg" width="100%" alt="Bulk Unsaver for Insta" /></picture></h3>
+<h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/blue/sky-unsaver-small.svg" /><img src="./assets/themes/blue/sky-unsaver.svg" width="100%" alt="Bulk Unsaver for Insta" /></picture></h3>
 
 Clear Instagram saves in batches. Keep the Saved tab open and the extension continues while you work in another tab.
 
@@ -94,7 +94,7 @@ Closing Chrome stops the run. A checkpoint after each removal lets the next run 
 <a name="show-learn-vrajeshlabs">&#8203;</a>`JavaScript` `MV3` `chrome.storage`<br />
 **[Case study](https://vrajeshlabs.com/projects/bulk-unsaver-for-insta/)** · [Chrome Web Store](https://chromewebstore.google.com/detail/bulk-unsaver-for-insta/jkkbfimmfiegakhkknnlolfgkhljggai)
 
-<h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/air/sky-learn-small.svg" /><img src="./assets/themes/air/sky-learn.svg" width="100%" alt="Learn with Vrajesh Labs" /></picture></h3>
+<h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/blue/sky-learn-small.svg" /><img src="./assets/themes/blue/sky-learn.svg" width="100%" alt="Learn with Vrajesh Labs" /></picture></h3>
 
 I built CampusHub to teach computer science. Trace a request from the browser to the database, then test a fix.
 
@@ -114,7 +114,7 @@ Two students see one seat left. Both get a confirmation. [How did that happen?](
 Other public repositories below contain earlier Android, QGIS/OpenLayers, Python, and data-analysis projects. Active store-published and commercial products remain in private repositories and are documented in full on [vrajeshlabs.com](https://vrajeshlabs.com/).
 
 <p align="center">
-  <a href="#user-content-after-hours"><picture><source media="(max-width: 900px)" srcset="./assets/themes/air/sky-morning-small.svg" /><img src="./assets/themes/air/sky-morning.svg" width="100%" alt="Under this sky, I dream. Then I build. Back to the top." /></picture></a>
+  <a href="#user-content-after-hours"><picture><source media="(max-width: 900px)" srcset="./assets/themes/blue/sky-morning-small.svg" /><img src="./assets/themes/blue/sky-morning.svg" width="100%" alt="Under this sky, I dream. Then I build. Back to the top." /></picture></a>
 </p>
 
 <p align="center">
