@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "theme": "blue",
+  "date": "2026-12-26",
+  "theme": "current",
   "remaining": [
     "sakura",
     "drive",
@@ -8,7 +8,6 @@
     "citrus",
     "alpine",
     "rangoli",
-    "print",
-    "current"
+    "print"
   ]
 }
