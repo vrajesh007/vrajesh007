@@ -375,7 +375,7 @@ const CHAPTERS = [
   {
     fileIndex: '02',
     index: '02',
-    status: 'CWS · V1.1.0 CANDIDATE',
+    status: 'CHROME WEB STORE · V1.1.3',
     title: 'GPhotos Unleashed',
     category: 'CHROME EXTENSION · LOCAL-FIRST',
     pitch: 'Exact-photo previews, confirmed batches, and verified recovery receipts.',
@@ -401,14 +401,14 @@ const CHAPTERS = [
   {
     fileIndex: '04',
     index: '04',
-    status: 'CHROME WEB STORE · LIVE',
+    status: 'CHROME WEB STORE · V1.57',
     title: 'Bulk Unsaver for Insta',
     category: 'CHROME EXTENSION · AUTOMATION',
     pitch: 'Clears large Instagram Saved collections across tab switches.',
     highlights: [
       { value: 'Background', label: 'Tab switches' },
-      { value: 'Resumable', label: 'Every step' },
-      { value: 'Locale-safe', label: 'DOM structure' },
+      { value: 'Run history', label: 'Cleared count' },
+      { value: 'Batch limit', label: 'Set post cap' },
     ],
   },
   {

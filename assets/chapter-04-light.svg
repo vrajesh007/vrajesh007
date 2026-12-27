@@ -16,9 +16,9 @@
 
   <!-- Top metadata bar -->
   <text x="26" y="29" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#9F5A18" letter-spacing="0.8">04</text>
-  <rect x="52" y="15" width="167" height="20" rx="10" fill="rgba(159, 90, 24, 0.10)" stroke="rgba(159, 90, 24, 0.28)" stroke-width="0.8"/>
-  <text x="135.5" y="28.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" fill="#8A4C12" letter-spacing="0.5">CHROME WEB STORE · LIVE</text>
-  <text x="233" y="28.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#6B6457" letter-spacing="0.8">CHROME EXTENSION · AUTOMATION</text>
+  <rect x="52" y="15" width="174" height="20" rx="10" fill="rgba(159, 90, 24, 0.10)" stroke="rgba(159, 90, 24, 0.28)" stroke-width="0.8"/>
+  <text x="139" y="28.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" fill="#8A4C12" letter-spacing="0.5">CHROME WEB STORE · V1.57</text>
+  <text x="240" y="28.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#6B6457" letter-spacing="0.8">CHROME EXTENSION · AUTOMATION</text>
   <text x="814" y="28.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6B6457" letter-spacing="0.7">PRIVATE SOURCE</text>
 
   <line x1="26" y1="43" x2="814" y2="43" stroke="rgba(23, 21, 18, 0.11)" stroke-width="1"/>
@@ -31,8 +31,8 @@
   <line x1="494" y1="54" x2="494" y2="102" stroke="rgba(23, 21, 18, 0.11)" stroke-width="1"/>
   <text x="510" y="72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#9F5A18">Background</text>
   <text x="510" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B6457">Tab switches</text>
-  <text x="616" y="72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#9F5A18">Resumable</text>
-  <text x="616" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B6457">Every step</text>
-  <text x="722" y="72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#9F5A18">Locale-safe</text>
-  <text x="722" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B6457">DOM structure</text>
+  <text x="616" y="72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#9F5A18">Run history</text>
+  <text x="616" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B6457">Cleared count</text>
+  <text x="722" y="72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#9F5A18">Batch limit</text>
+  <text x="722" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B6457">Set post cap</text>
 </svg>

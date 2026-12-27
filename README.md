@@ -57,7 +57,7 @@ I switch off Bluetooth mid-rewind to test the error message, then reconnect to c
 
 <h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/sakura/sky-photos-small.svg" /><img src="./assets/themes/sakura/sky-photos.svg" width="100%" alt="GPhotos Unleashed" /></picture></h3>
 
-Review the exact photos in a batch before you edit them. The extension checks each result in Google Photos.
+Review the exact photos a batch edit will affect, confirm the selection, then see which changes Google Photos actually applied.
 
 <p align="center">
   <img src="./assets/demo-gphotos-unleashed.gif" width="100%" alt="GPhotos Unleashed side panel showing a selection of photos and the available batch actions." />
@@ -66,7 +66,7 @@ Review the exact photos in a batch before you edit them. The extension checks ea
 When a reply goes missing, the extension marks the result as unknown. Only verified changes qualify for undo.
 
 <a name="show-may-the-job-be-with-you">&#8203;</a>`JavaScript` `MV3` `IndexedDB`<br />
-**[Case study](https://vrajeshlabs.com/projects/gphotos-unleashed/)** · v1.1.0 review candidate
+**[Case study](https://vrajeshlabs.com/projects/gphotos-unleashed/)** · [Chrome Web Store](https://chromewebstore.google.com/detail/gphotos-unleashed/kbjbkhdghbbhlpamholpapfihbkbndfo) · v1.1.3
 
 <h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/sakura/sky-jobs-small.svg" /><img src="./assets/themes/sakura/sky-jobs.svg" width="100%" alt="May The Job Be With You" /></picture></h3>
 
@@ -83,16 +83,16 @@ If two fields could take the same answer, the side panel flags the match for rev
 
 <h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/sakura/sky-unsaver-small.svg" /><img src="./assets/themes/sakura/sky-unsaver.svg" width="100%" alt="Bulk Unsaver for Insta" /></picture></h3>
 
-Clear Instagram saves in batches. Keep the Saved tab open and the extension continues while you work in another tab.
+Clear a collection or unsave Instagram posts everywhere. Keep the Instagram tab open while you work in another tab, and reopen the popup to see how many posts were cleared, skipped, or still need verification.
 
 <p align="center">
   <img src="./assets/demo-bulk-unsaver.gif" width="100%" alt="Bulk Unsaver for Insta removing posts from an Instagram Saved collection while its side panel tracks progress." />
 </p>
 
-Closing Chrome stops the run. A checkpoint after each removal lets the next run pick up where you left off.
+Closing Chrome stops the run. Reopen Saved, check what remains, then start a new run with a limit for the remaining posts.
 
 <a name="show-learn-vrajeshlabs">&#8203;</a>`JavaScript` `MV3` `chrome.storage`<br />
-**[Case study](https://vrajeshlabs.com/projects/bulk-unsaver-for-insta/)** · [Chrome Web Store](https://chromewebstore.google.com/detail/bulk-unsaver-for-insta/jkkbfimmfiegakhkknnlolfgkhljggai)
+**[Case study](https://vrajeshlabs.com/projects/bulk-unsaver-for-insta/)** · [Chrome Web Store](https://chromewebstore.google.com/detail/bulk-unsaver-for-insta/jkkbfimmfiegakhkknnlolfgkhljggai) · v1.57
 
 <h3><picture><source media="(max-width: 900px)" srcset="./assets/themes/sakura/sky-learn-small.svg" /><img src="./assets/themes/sakura/sky-learn.svg" width="100%" alt="Learn with Vrajesh Labs" /></picture></h3>
 
